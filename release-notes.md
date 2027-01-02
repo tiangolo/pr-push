@@ -8,6 +8,7 @@
 
 ### Internal
 
+* ⬆ Bump the github-actions group with 2 updates. PR [#29](https://github.com/tiangolo/pr-push/pull/29) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump the python-packages group across 1 directory with 8 updates. PR [#27](https://github.com/tiangolo/pr-push/pull/27) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * 🔒️ Generate GH actions workflow lockfile and bump Zizmor. PR [#26](https://github.com/tiangolo/pr-push/pull/26) by [@YuriiMotov](https://github.com/YuriiMotov).
 
